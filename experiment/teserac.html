@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- v5 -->
+    <script src='https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js'></script>
+</head>
+<body>
+    <script>
+                    
+    Tesseract.recognize(
+        './ji.png',
+        'eng',
+        { logger: m => console.log(m) }
+    ).then(({ data: { text } }) => {
+        console.log('Extracted Text:', text);
+        // Call the function to process the extracted text
+        processExtractedText(text);
+    });
+
+    function processExtractedText(extractedText) {
+    // Placeholder function for processing the extracted text
+    console.log('Processing Extracted Text:', extractedText);
+    }
+
+
+    </script>
+    
+</body>
+</html>
